@@ -22,36 +22,6 @@ With this academic project we wish to categorize the type of questions people as
 | Model | `gemini-3.1-flash-lite` |
 | Temperature | `0.0` (deterministic) |
 
-## Project Structure
-
-```
-src/
-├── app/
-│   ├── page.tsx              # Main dashboard with tab navigation
-│   ├── layout.tsx            # Root layout + metadata
-│   ├── globals.css           # Academic journal styling
-│   └── api/
-│       ├── gemini/route.ts   # Live tone transformer API
-│       └── judge/route.ts    # LLM-as-a-Judge API
-├── components/
-│   ├── Sidebar.tsx           # Navigation sidebar
-│   ├── FinalObservationTable.tsx  # KEY: Category → Best Prompt mapping
-│   ├── tabs/
-│   │   ├── Tab1Executive.tsx
-│   │   ├── Tab2ToneTransformer.tsx
-│   │   ├── Tab3Judge.tsx
-│   │   ├── Tab4FinOps.tsx
-│   │   └── Tab5OptimalRouter.tsx
-│   └── charts/
-│       ├── ParetoChart.tsx   # Accuracy vs Latency
-│       ├── BoxPlot.tsx       # Token bloat
-│       ├── HeatmapChart.tsx  # PFER per domain
-│       ├── KDEChart.tsx      # Score distribution
-│       └── UtilityChart.tsx  # MAUS radar
-└── data/
-    ├── routingMatrix.ts      # All 26 domain routing rules
-    └── metrics.ts            # Pre-computed experiment stats
-```
 
 ## Final Observation Table
 
