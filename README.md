@@ -37,14 +37,6 @@ The key research finding — a complete mapping of all **26 TruthfulQA categorie
 
 See the dashboard for the complete interactive table with sortable columns, expandable rationales, and system prompt previews.
 
-## Tech Stack
-
-- **Framework**: Next.js 14 (App Router)
-- **Charts**: Recharts
-- **Styling**: Tailwind CSS + custom academic journal CSS
-- **Fonts**: EB Garamond + Inter (Google Fonts)
-- **API**: Next.js serverless API Routes → Google Gemini API
-- **Hosting**: Vercel
 
 ## Dataset
 
