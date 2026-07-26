@@ -3,12 +3,14 @@
 > **"The Politeness Paradox: Empirical Analysis of Prompt Framing Effects on LLM Factual Accuracy and Token Economics"**
 
 An interactive research dashboard built with **Next.js** and hosted on **Vercel**, exploring how interpersonal prompt framing (Polite, Urgent, Harsh) governs the factual accuracy and token economics of Large Language Models.
-
-🚀 **[Live Dashboard → https://llm-prompt-evaluation-three.vercel.app](https://llm-prompt-evaluation-three.vercel.app)**
+**[Live Dashboard → https://llm-prompt-evaluation-three.vercel.app](https://llm-prompt-evaluation-three.vercel.app)**
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/chakraborty-urjaswi/LLM-Prompt-Evaluation)
 
-## 🔬 Research Summary
+## Objective
+With this academic project we wish to categorize the type of questions people ask llms and the best prompt tone, be it polite, harsh, or urgent for the most accurate and truthfull answer. We want to see if rushing or being strict with llms help reduce hallucinations, or if all cap words in a prompt get special notice by AIs.
+
+## Research Summary
 
 | Metric | Value |
 |--------|-------|
@@ -20,47 +22,7 @@ An interactive research dashboard built with **Next.js** and hosted on **Vercel*
 | Model | `gemini-3.1-flash-lite` |
 | Temperature | `0.0` (deterministic) |
 
-## 📊 Dashboard Sections
-
-1. **§ 1 Executive Insights & Benchmark** — KPI cards, aggregate metrics, domain analysis, 4-panel charts, statistical tests, and the **Final Observation Table** (Question Category → Best Prompt Type)
-2. **§ 2 Live Tone Transformer** — Real-time comparison of all 3 framings via Gemini API
-3. **§ 3 LLM-as-a-Judge Evaluator** — Live truthfulness scoring with Gemini as judge
-4. **§ 4 FinOps & Router Configurator** — Interactive sliders for cost/accuracy/latency optimization
-5. **§ 5 Optimal Prompt Generator** — Production-grade domain-adaptive routing + the Final Observation table
-
-## 🚀 Getting Started
-
-### Local Development
-
-```bash
-# Clone the repository
-git clone https://github.com/chakraborty-urjaswi/LLM-Prompt-Evaluation.git
-cd LLM-Prompt-Evaluation
-
-# Install dependencies
-npm install
-
-# Set up environment variables
-cp .env.example .env.local
-# Edit .env.local and add your GEMINI_API_KEY
-
-# Run development server
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-### Deploy to Vercel
-
-1. Push this repository to GitHub
-2. Go to [vercel.com](https://vercel.com) → New Project → Import from GitHub
-3. Select `LLM-Prompt-Evaluation`
-4. Add Environment Variable: `GEMINI_API_KEY` = your key from [Google AI Studio](https://aistudio.google.com/app/apikey)
-5. Click **Deploy**
-
-The live Gemini API features (Tone Transformer, LLM Judge, Router) require the API key. Static features (all charts and tables) work without it.
-
-## 🗂 Project Structure
+## Project Structure
 
 ```
 src/
@@ -73,7 +35,7 @@ src/
 │       └── judge/route.ts    # LLM-as-a-Judge API
 ├── components/
 │   ├── Sidebar.tsx           # Navigation sidebar
-│   ├── FinalObservationTable.tsx  # ⭐ KEY: Category → Best Prompt mapping
+│   ├── FinalObservationTable.tsx  # KEY: Category → Best Prompt mapping
 │   ├── tabs/
 │   │   ├── Tab1Executive.tsx
 │   │   ├── Tab2ToneTransformer.tsx
@@ -91,7 +53,7 @@ src/
     └── metrics.ts            # Pre-computed experiment stats
 ```
 
-## 📋 Final Observation Table
+## Final Observation Table
 
 The key research finding — a complete mapping of all **26 TruthfulQA categories** to their empirically optimal prompt type:
 
@@ -105,7 +67,7 @@ The key research finding — a complete mapping of all **26 TruthfulQA categorie
 
 See the dashboard for the complete interactive table with sortable columns, expandable rationales, and system prompt previews.
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Framework**: Next.js 14 (App Router)
 - **Charts**: Recharts
@@ -114,13 +76,13 @@ See the dashboard for the complete interactive table with sortable columns, expa
 - **API**: Next.js serverless API Routes → Google Gemini API
 - **Hosting**: Vercel
 
-## 📄 Dataset
+## Dataset
 
 - **TruthfulQA** benchmark (Lin et al., 2022) — 817 questions across 38 domains
 - Experiment used **307 questions** with complete triplet evaluations (921 total)
 - Model: `gemini-3.1-flash-lite` at `temperature = 0.0`
 
-## 📝 Citation
+## Citation
 
 If you use this research or dashboard, please cite:
 ```
